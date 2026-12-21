@@ -3,6 +3,9 @@ scopes:
     files:
       pnpm:
         include: []
+    barrier_files:
+      include:
+        - '**/*'
 merge_queue:
   max_parallel_checks: 2
 conflict_resolvers:
